@@ -17,7 +17,7 @@ import ProfileView from '../components/dashboard/ProfileView';
 const EcoLearnPlatform = () => {
   const [currentUser, setCurrentUser] = useState({
     name: 'Shubham',
-    school: 'DAV Public School, Chandigarh',
+    school: 'DAV Public School, Jharkhand',
     grade: '10th Grade',
     ecoPoints: 2450,
     level: 'Eco Champion',
